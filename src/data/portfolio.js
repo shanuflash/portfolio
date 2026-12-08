@@ -78,7 +78,7 @@ export const experience = [
       'Designed and implemented an interactive Executive Dashboard for Ticket Management, engineering custom date ranges, paginated list views, and chart visualizations to **provide enterprise clients with real-time operational analytics**.',
       'Developed core productivity features including a Lexical-based rich text editor, custom macros, quick replies, and reusable attachment viewers while **integrating Node.js backend services** to automate ticket workflows.',
       'Built full-stack pricing, upgrade, trial expiry, and feature-gating infrastructure, **implementing backend microservices** to enforce usage limits, manage Stripe billing, and handle subscriptions.',
-      'Engineered core growth automation tools inside the "Area51" internal super-admin console, creating an automated seasonal campaign manager and handling cross-platform subaccount unlinking **with real-time billing synchronization**.',
+      'Engineered core growth automation tools in the internal super-admin console, including an automated seasonal campaign manager and cross-platform subaccount unlinking **with real-time billing synchronization**.',
       'Expanded authentication and platform security by developing Apple Sign-In, multi-channel 2FA (Email, SMS, TOTP), and password policy enforcement flows **backed by PostgreSQL and Redis**.',
       'Engineered a centralized library of reusable components and shared UI systems including standardized banners, onboarding widgets, and sandbox tooling **reducing frontend development redundancy by 30%**.',
     ],
